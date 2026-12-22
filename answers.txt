@@ -10,9 +10,11 @@ Q5: SELECT name FROM products
 Q6: INSERT INTO products (name, category, price, in_stock)
     VALUES ("Lamp", "Furniture", 120, True);
 Q7: UPDATE products
-    SET Chair = 500;
+    SET Chair = 500
+    WHERE Chair = 500;
 Q8: UPDATE products
-    SET Desk = True;
+    SET in_stock = 1
+    WHERE DESK = True;
 Q9: DELETE FROM products
     WHERE name = "Pen";
 Q10: name: Mouse Notebook Pen
