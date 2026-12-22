@@ -2,3 +2,5 @@
 1.2 cd ..
 2. mkdir "logs" && touch logs/app.log
 3. ls /etc > etc_list.txt
+4. > דורס את הטקסט הקיים
+   >> מוסיף לסוף הקובץ בנוסף לטקסט הקיים
