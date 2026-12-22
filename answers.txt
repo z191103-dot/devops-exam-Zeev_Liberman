@@ -1,0 +1,18 @@
+Q1: SELECT * FROM products
+Q2: SELECT name, price FROM products 
+    WHERE category = "Electronics";
+Q3: SELECT * FROM products
+    WHERE price > 100;
+Q4: SELECT * FROM products
+    WHERE in_stock = 0;
+Q5: SELECT name FROM products
+    WHERE id = 3;
+Q6: INSERT INTO products (name, category, price, in_stock)
+    VALUES ("Lamp", "Furniture", 120, True);
+Q7: UPDATE products
+    SET Chair = 500;
+Q8: UPDATE products
+    SET Desk = True;
+Q9: DELETE FROM products
+    WHERE name = "Pen";
+Q10: name: Mouse Notebook Pen
